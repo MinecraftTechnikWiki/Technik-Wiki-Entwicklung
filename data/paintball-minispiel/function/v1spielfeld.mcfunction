@@ -1,5 +1,5 @@
 
-execute at @e[distance=..100,type=minecraft:interaction,tag=EtiPaintBMS.1Startpunkt] positioned ~-5 ~-1 ~-5 at @e[dx=10,dy=16,dz=10,type=minecraft:snowball] run particle minecraft:block{block_state:{Name:"minecraft:barrier"} } ~ ~ ~ 0 0 0 1 1 force @a[distance=..15,tag=EtiPaintBMS.1Spielen]
+execute at @e[distance=..100,type=minecraft:interaction,tag=EtiPaintBMS.1Startpunkt] positioned ~-5 ~-1 ~-5 at @e[dx=10,dy=16,dz=10,type=minecraft:snowball] run particle minecraft:block{block_state:{id:"minecraft:barrier"} } ~ ~ ~ 0 0 0 1 1 force @a[distance=..15,tag=EtiPaintBMS.1Spielen]
 
 execute at @e[distance=..100,type=minecraft:interaction,tag=EtiPaintBMS.1Startpunkt] positioned ~-5 ~-1 ~-5 run kill @e[dx=10,dy=16,dz=10,type=minecraft:snowball]
 
